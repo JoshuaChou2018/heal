@@ -16,6 +16,7 @@
 \usepackage{fancyhdr}
 \usepackage{lastpage}
 \usepackage{tcolorbox}
+\usepackage{needspace}
 \usepackage[hidelinks]{hyperref}
 
 % Chinese name next to the English name (uses a macOS system font if available)
@@ -56,7 +57,7 @@
 \newcommand{\entry}[2]{\noindent\textbf{#1}\hfill #2\par\vspace{1pt}}
 
 % Date-left row (awards, teaching, talks, services)
-\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\textwidth}{@{}p{2.4cm}X@{}}#1 & #2\end{tabularx}\vspace{1pt}}
+\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\textwidth}{@{}p{2.4cm}>{\raggedright\arraybackslash}X@{}}#1 & #2\end{tabularx}\vspace{1pt}}
 
 % Publication list environment: bracketed labels in the left margin
 \newenvironment{pubs}{\begin{itemize}[leftmargin=1.7cm,labelsep=0.25cm,itemsep=3pt,parsep=0pt,topsep=2pt]\sloppy}{\end{itemize}}
@@ -152,7 +153,7 @@ Homepage: \url{https://www.joshuachou.ink/about} $\cdot$ Email: \href{mailto:jue
 \section{Honors and Awards}
 
 \dated{2026}{Stanford University's World's Top 2\% Scientists list}
-\dated{2025}{Innovation awards for Outstanding Scientific Research Achievements, The 27th China Hi-tech Fair (two awards)}
+\dated{2025}{Innovation awards for Outstanding Scientific Research Achievements ({\zhfont 第二十七届高交会“优秀科研成果创新奖”}), The 27th China Hi-tech Fair (two awards)}
 \dated{2025}{The first batch of Members of ISCB-China Council}
 \dated{2025}{CEMSE Dean's List Award, KAUST}
 \dated{2024}{CEMSE Dean's List Award, KAUST}
@@ -279,17 +280,17 @@ Homepage: \url{https://www.joshuachou.ink/about} $\cdot$ Email: \href{mailto:jue
 \dated{2026/11/26}{From Seeing Disease to Treating Disease: Trustworthy Multimodal and Agentic AI for Healthcare and Autonomous Biomedical Discovery. \textit{Oral.} \href{https://abic.hk/rushmore_event/globalsummit2026/}{InnoHK ABIC Global Summit 2026}: AI-Powered and Biomedical Breakthroughs Bridging Industry and Capital Markets, Hong Kong, China.}
 \dated{2026/08/11}{MCP-Native Graph Planning-based Biomedical Agent System. \textit{Oral.} CBC 2026, Liyang, China.}
 \dated{2026/07/30}{Towards Trustworthy, Explainable and Ethical Intelligent Healthcare. \textit{Oral.} The 12th WACBE World Congress on Biomedical Engineering (WACBE 2026), Changzhou, China.}
-\dated{2025/11/28}{Towards Trustworthy, Explainable and Ethical Intelligent Healthcare. \textit{Oral.} Intelligence Empower Digital Future, 2025 Smart Healthcare and Digital Health Innovation Development Conference, Shenzhen, China.}
-\dated{2025/08/10}{Towards Healthcare Ethical AI. \textit{Oral.} 10th China Computer Federation Bioinformatics Conference, Haikou, Hainan, China.}
-\dated{2025/07/14}{Towards Healthcare Ethical AI. \textit{Oral.} Innovative Practice of New Medicine: Artificial Intelligence Empowering Scientific Research, Shantou University Medical College, China.}
-\dated{2025/06/06}{Towards Healthcare Ethical AI. \textit{Oral.} BAAI Conference, 2025, Beijing, China.}
+\dated{2025/11/28}{{\zhfont 迈向可信赖、强解释性与道德的智慧医疗人工智能} (Towards Trustworthy, Explainable and Ethical Intelligent Healthcare). \textit{Oral.} {\zhfont “智汇湾区，数创未来”——2025智慧医疗与数字健康创新融合发展大会} (``Intelligence Empower Digital Future'' -- 2025 Smart Healthcare and Digital Health Innovation Development Conference), Shenzhen, China.}
+\dated{2025/08/10}{{\zhfont 迈向智慧医疗的伦理人工智能} (Towards Healthcare Ethical AI). \textit{Oral.} {\zhfont 第十届中国计算机学会生物信息学会议} (10th China Computer Federation Bioinformatics Conference), {\zhfont 海南海口} (Haikou, Hainan), China.}
+\dated{2025/07/14}{{\zhfont 迈向智慧医疗的伦理人工智能} (Towards Healthcare Ethical AI). \textit{Oral.} {\zhfont “新医科的创新实践：人工智能赋能科学研究”} (Innovative Practice of New Medicine: Artificial Intelligence Empowering Scientific Research), {\zhfont 汕头大学医学院} (Shantou University Medical College), China.}
+\dated{2025/06/06}{{\zhfont 迈向智慧医疗的伦理人工智能} (Towards Healthcare Ethical AI). \textit{Oral.} BAAI Conference, 2025 ({\zhfont 北京智源大会}), Beijing, China.}
 \dated{2025/05/15}{Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Poster.} Inaugural KCSH Conference: Shaping the Future of Smart Health, Jeddah, Saudi Arabia.}
 \dated{2025/02/24}{Private Artificial Intelligence (PAI) for Healthcare. \textit{Oral.} Shanghai Innovation Institute, China.}
 \dated{2024/11/27}{Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Poster.} 1st International Health Conference on Quality and Organization Excellence, Jeddah, Saudi Arabia.}
 \dated{2024/11/04}{Private Artificial Intelligence (PAI) for Healthcare. \textit{Oral.} Westlake University, China.}
 \dated{2024/10/28}{Private Artificial Intelligence (PAI) for Healthcare. \textit{Oral.} CUHK-Shenzhen, China.}
 \dated{2024/10/22}{Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Poster.} Health Innovation Week, 2024 Global Health Exhibition, Riyadh, Saudi Arabia.}
-\dated{2024/08/15}{AI for Healthcare: Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Oral.} Intelligent Computing Enabled Medicine, Shantou University Medical School, China.}
+\dated{2024/08/15}{AI for Healthcare: Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Oral.} {\zhfont 汕头大学医学院“智能计算赋能医学”} (Intelligent Computing Enabled Medicine, Shantou University Medical School), China.}
 \dated{2023/11/22}{Introduction to ChatGPT and Application of GPT in Healthcare. \textit{Oral.} Saudi Olympiad Elite Camp, King Abdullah University of Science and Technology, Saudi Arabia.}
 \dated{2023/09/20}{A Unified Method to Revoke the Private Data of Patients in Intelligent Healthcare with Audit to Forget. \textit{Oral.} CBRC Seminar, King Abdullah University of Science and Technology, Saudi Arabia.}
 \dated{2023/06/12}{SkinGPT-4: An Interactive Dermatology Diagnostic System with Visual Large Language Model. \textit{Oral.} \href{https://gptworkshop2023.kaust.edu.sa/}{Unlocking the Power of `ChatGPT'}, King Abdullah University of Science and Technology, Saudi Arabia.}
@@ -297,7 +298,7 @@ Homepage: \url{https://www.joshuachou.ink/about} $\cdot$ Email: \href{mailto:jue
 \dated{2023/02/02}{Audit to Forget: A Unified Method to Revoke Patients' Private Data in Intelligent Healthcare. \textit{Oral \& Poster.} Spotlight, \href{https://cemse.kaust.edu.sa/ai/aii-symp-2023}{Rising Stars in AI Symposium 2023 at KAUST}, Saudi Arabia.}
 \dated{2022/11/10}{Privacy in Bioinformatics and Intelligent Healthcare. \textit{Poster.} Smart-Health Student Research Symposium, KAUST, Saudi Arabia.}
 \dated{2022/03/29}{PPML-Omics: a Privacy-Preserving federated Machine Learning system protects patients' privacy from omic data. \textit{Oral.} CBRC Dual Seminar, King Abdullah University of Science and Technology, Saudi Arabia.}
-\dated{2022/03/09}{PPML-Omics: a Privacy-Preserving federated Machine Learning system protects patients' privacy from omic data. \textit{Oral.} BDAI, Beijing, China.}
+\dated{2022/03/09}{PPML-Omics: a Privacy-Preserving federated Machine Learning system protects patients' privacy from omic data. \textit{Oral.} {\zhfont BDAI重点实验室研究生沙龙第19期，中国人民大学高瓴人工智能学院} (BDAI, Renmin University of China), Beijing, China.}
 
 %---------- PUBLICATIONS ----------
 
@@ -408,12 +409,13 @@ Homepage: \url{https://www.joshuachou.ink/about} $\cdot$ Email: \href{mailto:jue
 
 %---------- MEMBERSHIPS ----------
 
+\needspace{8\baselineskip}
 \section{Memberships}
 
 \dated{2018 -- present}{Member of Chinese Association for Artificial Intelligence (CAAI)}
 \dated{2022 -- present}{Member of the International Asia-Pacific Bioinformatics Network (APBioNET)}
 \dated{2023 -- present}{Member of Global Burden of Disease (GBD) Collaborator Network}
-\dated{2025 -- present}{Corresponding Member of the Bioinformatics Technical Committee, CCF}
+\dated{2025 -- present}{{\zhfont CCF生物信息专委会通讯委员} (Corresponding Member of the Bioinformatics Technical Committee, CCF)}
 \dated{2025 -- present}{Member of ISCB-China Council}
-\dated{2025 -- present}{Member of the Oncology Imaging and Big Data Branch, Guangdong Medical Association}
+\dated{2025 -- present}{{\zhfont 广东省医学会肿瘤影像与大数据分会委员} (Member of the Oncology Imaging and Big Data Branch, Guangdong Medical Association)}
 \end{document}
