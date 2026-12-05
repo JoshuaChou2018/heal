@@ -1,0 +1,479 @@
+%-------------------------
+% Curriculum Vitae of Juexiao Zhou
+% Format adapted from the CV style of Yang You (NUS)
+% Compile with XeLaTeX / Tectonic
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[top=1.8cm,bottom=2.2cm,left=2.0cm,right=2.0cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+
+% Chinese name next to the English name (uses a macOS system font if available)
+\IfFontExistsTF{Songti SC}{%
+  \newfontfamily\zhfont{Songti SC}%
+}{%
+  \IfFontExistsTF{Hiragino Sans GB}{\newfontfamily\zhfont{Hiragino Sans GB}}{%
+    \IfFontExistsTF{Heiti SC}{\newfontfamily\zhfont{Heiti SC}}{%
+      \IfFontExistsTF{Arial Unicode MS}{\newfontfamily\zhfont{Arial Unicode MS}}{%
+        \newcommand{\zhfont}{\rmfamily}%
+      }%
+    }%
+  }%
+}
+\newcommand{\zhname}{{\zhfont 周觉晓}}
+
+% Colors sampled from the reference CV
+\definecolor{navy}{RGB}{31,58,95}
+\definecolor{hlbg}{RGB}{241,244,248}
+
+% Section headers: navy, bold, full-width rule underneath
+\titleformat{\section}{\Large\bfseries\color{navy}}{}{0pt}{}[{\color{navy}\titlerule[1pt]}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+% Footer: name left, page x / y right
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small\color{gray}Juexiao Zhou $\cdot$ Curriculum Vitae}
+\fancyfoot[R]{\small\thepage\ / \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\emergencystretch=2em
+
+% Bold entry with right-aligned date range
+\newcommand{\entry}[2]{\noindent\textbf{#1}\hfill #2\par\vspace{1pt}}
+
+% Date-left row (awards, teaching, talks, services)
+\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\textwidth}{@{}p{2.4cm}X@{}}#1 & #2\end{tabularx}\vspace{1pt}}
+
+% Publication list environment: bracketed labels in the left margin
+\newenvironment{pubs}{\begin{itemize}[leftmargin=1.7cm,labelsep=0.25cm,itemsep=3pt,parsep=0pt,topsep=2pt]\sloppy}{\end{itemize}}
+
+\setlist[itemize]{leftmargin=0.45cm,itemsep=2pt,parsep=0pt,topsep=2pt}
+
+\begin{document}
+
+%---------- HEADING ----------
+
+{\Huge\bfseries\color{navy}Juexiao Zhou {\Large\zhname}}\\[3pt]
+Tenure-track Assistant Professor, School of Data Science, The Chinese University of Hong Kong, Shenzhen\\
+Healthcare Ethical AI Lab (HEAL) $\cdot$ Office: Zhi Xin Building, 403b, CUHK-Shenzhen\\
+Homepage: \url{https://www.joshuachou.ink/about} $\cdot$ Email: \href{mailto:juexiao.zhou@gmail.com}{juexiao.zhou@gmail.com} $\cdot$ Google Scholar: \href{https://scholar.google.com/citations?hl=en&user=g9jpQqEAAAAJ}{link} $\cdot$ LinkedIn: \href{https://www.linkedin.com/in/joshuachou2017/}{link} $\cdot$ GitHub: \href{https://github.com/JoshuaChou2018}{link} $\cdot$ ORCID: \href{https://orcid.org/0000-0002-6739-6236}{link} $\cdot$ DBLP: \href{https://dblp.org/pid/271/8623.html}{link}\\[1pt]
+{\small\color{gray}CV version: v20261205}\\[2pt]
+{\color{navy}\rule{\textwidth}{1.5pt}}
+
+%---------- RESEARCH GOAL ----------
+
+\vspace{4pt}
+\textbf{Research goal:} My research lies at the vibrant intersection of computer science, biology, and healthcare, with a long-term vision of harnessing AI to extend human healthspan and lifespan. To reach this goal, my work spans three core areas:
+\begin{itemize}
+    \item \textbf{AI-driven intelligent healthcare:} cutting-edge AI algorithms, particularly DL and LLMs, to enable disease detection, prognosis, and risk assessment across clinical settings.
+    \item \textbf{Bioinformatics:} intelligent computational frameworks to decode gene regulatory networks, predict protein function and structure, and model complex biological systems, as well as curiosity-driven AI scientists based on AI agents.
+    \item \textbf{Ethical and trustworthy AI in healthcare:} the ethical and societal implications of AI in medicine, focusing on privacy, security, bias, fairness, and toxicity.
+\end{itemize}
+\textbf{Keywords:} Intelligent Healthcare $\cdot$ Bioinformatics $\cdot$ Large Language Models $\cdot$ Trustworthy AI $\cdot$ Privacy-Preserving Machine Learning
+
+%---------- HIGHLIGHTS ----------
+
+\section{Highlights}
+\begin{tcolorbox}[colback=hlbg,colframe=hlbg,sharp corners,boxrule=0pt,left=8pt,right=8pt,top=4pt,bottom=4pt]
+\begin{itemize}
+    \item \textbf{First/corresponding-author papers in top venues:} Nature Methods (2026), Nature Communications (2023, 2023, 2024), Science Advances (2023), npj Artificial Intelligence (2025), and Advanced Science (2024); 11 first-author papers in total.
+    \item \textbf{43 journal and 4 conference publications:} including 11 Global Burden of Disease (GBD) collaborative studies in The Lancet family; member of the GBD Collaborator Network.
+    \item \textbf{SkinGPT-4:} the first multimodal large language model for dermatological diagnosis (Nature Communications 2024), covered by Arab News, Radio Television Hong Kong (RTHK), Inside Precision Medicine, and other media.
+    \item \textbf{Recognition:} listed in Stanford University's World's Top 2\% Scientists (2026).
+    \item \textbf{Community services:} Editorial Board Member of npj Artificial Intelligence and BMC Bioinformatics; 100+ reviews for Nature, Nature Methods, Nature Communications, NeurIPS, ICML, MICCAI, and other venues.
+    \item \textbf{Awards:} KAUST CEMSE Dean's List Award four years in a row (2022--2025); CEMSE Excellent Research Award (2021).
+    \item \textbf{Entrepreneurship:} co-founder of BeautyX.ai and DermAssure.ai.
+\end{itemize}
+\end{tcolorbox}
+
+%---------- EDUCATION ----------
+
+\section{Education}
+
+\entry{Ph.D. in Computer Science, King Abdullah University of Science and Technology (KAUST)}{12/2021 -- 05/2025}
+\begin{itemize}
+    \item Advisor: Prof. \href{https://scholar.google.com/citations?user=wqdK8ugAAAAJ}{Xin Gao}; GPA: 4.00/4.00
+\end{itemize}
+
+\entry{M.S. in Computer Science, King Abdullah University of Science and Technology (KAUST)}{08/2020 -- 12/2021}
+\begin{itemize}
+    \item Advisor: Prof. \href{https://scholar.google.com/citations?user=wqdK8ugAAAAJ}{Xin Gao}; GPA: 3.95/4.00
+\end{itemize}
+
+\entry{B.S. (Honored) in Bioinformatics, Southern University of Science and Technology (SUSTech)}{09/2016 -- 06/2020}
+\begin{itemize}
+    \item Advisor: Prof. \href{https://scholar.google.com/citations?user=bKZA82cAAAAJ}{Wei Chen}; GPA: 3.92/4.00
+\end{itemize}
+
+%---------- APPOINTMENTS ----------
+
+\section{Appointments}
+
+\entry{School of Data Science, The Chinese University of Hong Kong, Shenzhen}{08/2025 -- present}
+\begin{itemize}
+    \item Tenure-track Assistant Professor in Computer Science
+\end{itemize}
+
+\entry{King Abdullah University of Science and Technology (KAUST), Saudi Arabia}{12/2021 -- 04/2025}
+\begin{itemize}
+    \item Student Ambassador, CEMSE
+\end{itemize}
+
+%---------- STARTUP ----------
+
+\section{Startup}
+
+\entry{BeautyX.ai, Saudi Arabia}{09/2024 -- 12/2025}
+\begin{itemize}
+    \item Co-founder \& Chief Scientist
+\end{itemize}
+
+\entry{DermAssure.ai, United States}{04/2024 -- present}
+\begin{itemize}
+    \item Co-founder \& Chief AI Scientist
+\end{itemize}
+
+%---------- HONORS & AWARDS ----------
+
+\section{Honors and Awards}
+
+\dated{2026}{Stanford University's World's Top 2\% Scientists list}
+\dated{2025}{Innovation awards for Outstanding Scientific Research Achievements, The 27th China Hi-tech Fair (two awards)}
+\dated{2025}{The first batch of Members of ISCB-China Council}
+\dated{2025}{CEMSE Dean's List Award, KAUST}
+\dated{2024}{CEMSE Dean's List Award, KAUST}
+\dated{2023}{CEMSE Dean's List Award, KAUST}
+\dated{2022}{CEMSE Dean's List Award, KAUST}
+\dated{2022}{KAUST AII's NeurIPS travel grant}
+\dated{2021}{Excellent Research Award, CEMSE, KAUST}
+\dated{2021}{Student ambassador, CEMSE, KAUST}
+\dated{2021}{Yearly best student award, CEMSE, KAUST}
+\dated{2020}{Full scholarship for MS/PhD study, KAUST}
+\dated{2020}{Outstanding graduate of SUSTech}
+\dated{2020}{Cum Laude Graduate of the Department of Biology (Top 1/10), SUSTech}
+\dated{2019}{The Guinness world record for ``the most vows received by a single civilized act activity''}
+\dated{2019}{Candidate for 2019 National Scholarship}
+\dated{2018}{Summer social practice excellent experience Award}
+\dated{2018}{Excellent Student, The First Prize Scholarship}
+\dated{2018}{Outstanding volunteer for the 12th CBIS Biennial Meeting, Shenzhen, China}
+\dated{2018}{Candidate for 2018 National Scholarship}
+\dated{2017}{Excellent Student, The First Prize Scholarship}
+\dated{2017}{Dean scholarship, The First Prize Scholarship}
+\dated{2017}{Excellent Student Cadre}
+\dated{2017}{Outstanding Volunteer of 2017 Shenzhen International Precision Medicine Summit}
+\dated{2017}{Alma mater practice excellent team}
+\dated{2016}{Outstanding Volunteer of the 3rd Shenzhen International Life Science \& Health Industry Summit}
+\dated{2016}{National Literary Creation Award}
+\dated{2016}{Excellent Student, The Second Prize Scholarship}
+
+%---------- ACADEMIC SERVICES ----------
+
+\section{Academic Services}
+
+\dated{\textbf{Editorial Board}}{Member of npj Artificial Intelligence, 2025--present}
+\dated{}{Member of BMC Bioinformatics, 2024--present}
+\dated{}{Guest Editor Assistant of \href{https://elspub.com/journals/biomedical-informatics/special_issues/Biomedical\%20Informatics}{Biomedical Informatics}, Special issue: spatial transcriptomics, 2024--present}
+\dated{\textbf{PC Member}}{ISMB 2026, BIBM 2026}
+\dated{\textbf{Co-Chair}}{\href{https://www.ishis.org/}{IS-HIS 2025 Symposium}, ICCNS2025, Varna, Bulgaria}
+\dated{\textbf{Administrator}}{\href{https://www.joshuachou.ink/about/index.en.assets/InCoB2022.pdf}{The 21st International Conference on Bioinformatics (InCoB2022)}}
+\dated{\textbf{Reviewer}}{AAAI 2027 (\#6); \href{https://ai4d3.github.io/}{AI4D3 @ NeurIPS 2023} (\#1); ACS Synthetic Biology (\#1); BIBM 2026 (\#8); Bioinformatics (\#3); BMC Artificial Intelligence (\#1); BMC Bioinformatics (\#2); BMC Cardiovascular Disorders (\#1); BMC Medical Informatics and Decision Making (\#1); Computers in Biology and Medicine (\#21); Computational Biology and Chemistry (\#3); Computerized Medical Imaging and Graphics (\#2); Computational and Structural Biotechnology Journal (\#1); Genome Biology (\#1); Genome Research (\#2); Heliyon (\#1); IJCAI-ECAI 2022 (\#1); ICONIP 2020 (\#1); ICMLA 2021 (\#1); ICML 2026 (\#6); ICLR 2026 CAO Workshop (\#2); ISMB 2026 (\#5); International Journal of Intelligent Systems (\#1); IEEE Transactions on Knowledge and Data Engineering (\#1); International Journal of Machine Learning and Cybernetics (\#1); Journal of Bioinformatics and Computational Biology (\#1); Knowledge and Information Systems (\#1); Medical Image Analysis (\#2); MICCAI 2020 (\#1); MICCAI 2024 (\#5); Multimedia Systems (\#1); Nature (\#1); Nature Methods (\#3); Nature Communications (\#5); npj Precision Oncology (\#1); npj Digital Medicine (\#2); npj Digital Public Health (\#1); npj Artificial Intelligence (\#2); NeurIPS 2026 (\#4); Quantitative Biology (\#3); SIGKDD 2022 (\#2); Scientific Reports (\#4); TMLR (\#2)}
+
+%---------- TEACHING ----------
+
+\section{Teaching}
+
+\textbf{Instructor, CUHK-Shenzhen}
+\dated{Summer 2026}{CSC3100 Data Structures, CUHK-Shenzhen, China}
+\dated{Fall 2025}{CSC3100 Data Structures, CUHK-Shenzhen, China}
+\dated{Fall 2025}{DDA3020 Machine Learning, CUHK-Shenzhen, China}
+
+\vspace{4pt}
+\textbf{Teaching Assistant / Guest Lecturer, KAUST} (cooperated with Prof. Xin Gao unless otherwise noted)
+\dated{Fall 2024/2025}{CS220 Data Analytics -- AI Camp for Ministry of Interior, Saudi Arabia, Teaching Assistant}
+\dated{Fall 2024/2025}{CS220 Data Analytics, Saudi Arabia, Teaching Assistant}
+\dated{Fall 2023/2024}{CS220 Data Analytics -- AI Camp for Ministry of Interior, Saudi Arabia, Senior Teaching Assistant}
+\dated{Fall 2022/2023}{CS220 Data Analytics, Teaching Assistant}
+\dated{Fall 2022/2023}{BioE 201/230 Foundations of Bioengineering, Guest Lecturer:
+\href{https://colab.research.google.com/drive/1AqzzwgcwQpK36LwIBu0xg6zmkWDUmwoM}{Lab 1. Genome data analysis (2022.08.30)};
+\href{https://colab.research.google.com/drive/16auY7KCXS4g5ly4Kq6K9EuiSE_LeSzLz}{Lab 2. Protein sequence analysis (2022.09.06)};
+\href{https://colab.research.google.com/drive/1CQmEgsdkyPuIwgW28eiqgf8v13OT6UD-}{Lab 3. Protein structure and function (2022.09.13)}}
+\dated{Spring 2022}{CS398 Graduate Seminar, Teaching Assistant (cooperated with Prof. Dominik Michels)}
+
+%---------- STUDENTS SUPERVISED ----------
+
+\section{Students Supervised}
+
+\textbf{Ph.D. Students (at CUHK-Shenzhen)}
+\begin{itemize}
+    \item \textbf{Zhangtianyi Chen}: B.S., Jinan University; 09/2025 -- present; interned at Qwen (Alibaba)
+    \item \textbf{Zijian Wang}: B.S., Dalian University of Technology; 09/2025 -- present
+    \item \textbf{Ziwen Wang}: M.S., UIUC; 09/2026 -- present
+\end{itemize}
+
+\textbf{MPhil Students (at CUHK-Shenzhen)}
+\begin{itemize}
+    \item \textbf{Yuhao Shen}: B.S., Hangzhou Dianzi University; 09/2025 -- present; interned at Ant Group
+    \item \textbf{Xinyuan Zhang}: B.S., Xi'an Jiaotong-Liverpool University; 09/2025 -- present
+    \item \textbf{Xuanrui Liu}: B.S., Northeast Forestry University; 06/2026 -- present
+\end{itemize}
+
+\textbf{Postdoctoral Researchers}
+\begin{itemize}
+    \item \textbf{Bing Yang}: Ph.D., SUSTech; 07/2026 -- present
+\end{itemize}
+
+\textbf{Research Assistants}
+\begin{itemize}
+    \item \textbf{Yige Liu}: B.S., University of Sydney; 10/2026 -- present
+    \item \textbf{Zhuoyi Fang}: B.S., Yangzhou University; 10/2026 -- present
+    \item \textbf{Zhengyang Liu}: B.S., CUHK-Shenzhen; M.S., The University of Hong Kong; 10/2026 -- present
+    \item \textbf{Yufan Zhang}: B.S., Xi'an Jiaotong University; M.S., Zhejiang University; 07/2026 -- present
+\end{itemize}
+
+\textbf{Interns}
+\begin{itemize}
+    \item \textbf{Yike Zhong}: B.S., CUHK-Shenzhen; 09/2026 -- present
+    \item \textbf{Jiayi Lin}: B.S., South China University of Technology; 08/2026 -- present
+    \item \textbf{Haowei Chen}: B.S., Sun Yat-sen University; 08/2026 -- present
+    \item \textbf{Chang Dao}: B.S., CUHK-Shenzhen; 11/2025 -- present
+    \item \textbf{Haoran Yang}: B.S., CUHK-Shenzhen; 10/2025 -- present
+    \item \textbf{Yuanhao He}: M.S., CUHK-Shenzhen; 09/2025 -- present
+\end{itemize}
+
+\textbf{Alumni}
+\begin{itemize}
+    \item \textbf{Xiangjun Zhang}: B.S., Southeast University; 06/2026 -- 09/2026 (intern) $\rightarrow$ MPhil @ HKU
+    \item \textbf{Jiahe Qian}: M.S., Chinese Academy of Sciences; 06/2025 -- 06/2026 (RA) $\rightarrow$ Ph.D. @ CUHK
+    \item \textbf{Florensia Widjaja}: B.S., CUHK-Shenzhen; 06/2025 -- 05/2026 (intern) $\rightarrow$ PolyU
+    \item \textbf{Yuyuan Yang}: B.S., Southwest University of Science and Technology; 10/2025 -- 01/2026 (RA) $\rightarrow$ SLAI
+    \item \textbf{Jindong Jiang}: B.S., Nanjing University; 11/2024 -- 09/2025 (intern); published a co-first-authored paper in Briefings in Bioinformatics
+\end{itemize}
+
+\textbf{At KAUST (during my Ph.D.)}
+\begin{itemize}
+    \item \textbf{Jiaqi Dong}: Ph.D., KAUST, 2025
+    \item \textbf{Jingyi Fang}: remote intern, 2025
+    \item \textbf{Yuxin He}: remote intern, B.S., Sun Yat-sen University, 2025
+    \item \textbf{Pavel Putintcev}: M.S., KAUST, 2024
+    \item \textbf{Mohammed Saif}: Sr. System Administrator/DevOps Evangelist, KAUST, 2024; master's thesis on the application of advanced AI methods in the diagnosis of difficult skin diseases, Liverpool John Moores University
+\end{itemize}
+
+%---------- INVITED TALKS ----------
+
+\section{Invited Talks}
+
+\dated{2026/11/26}{From Seeing Disease to Treating Disease: Trustworthy Multimodal and Agentic AI for Healthcare and Autonomous Biomedical Discovery. \textit{Oral.} \href{https://abic.hk/rushmore_event/globalsummit2026/}{InnoHK ABIC Global Summit 2026}: AI-Powered and Biomedical Breakthroughs Bridging Industry and Capital Markets, Hong Kong, China.}
+\dated{2026/08/11}{MCP-Native Graph Planning-based Biomedical Agent System. \textit{Oral.} CBC 2026, Liyang, China.}
+\dated{2026/07/30}{Towards Trustworthy, Explainable and Ethical Intelligent Healthcare. \textit{Oral.} The 12th WACBE World Congress on Biomedical Engineering (WACBE 2026), Changzhou, China.}
+\dated{2025/11/28}{Towards Trustworthy, Explainable and Ethical Intelligent Healthcare. \textit{Oral.} Intelligence Empower Digital Future, 2025 Smart Healthcare and Digital Health Innovation Development Conference, Shenzhen, China.}
+\dated{2025/08/10}{Towards Healthcare Ethical AI. \textit{Oral.} 10th China Computer Federation Bioinformatics Conference, Haikou, Hainan, China.}
+\dated{2025/07/14}{Towards Healthcare Ethical AI. \textit{Oral.} Innovative Practice of New Medicine: Artificial Intelligence Empowering Scientific Research, Shantou University Medical College, China.}
+\dated{2025/06/06}{Towards Healthcare Ethical AI. \textit{Oral.} BAAI Conference, 2025, Beijing, China.}
+\dated{2025/05/15}{Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Poster.} Inaugural KCSH Conference: Shaping the Future of Smart Health, Jeddah, Saudi Arabia.}
+\dated{2025/02/24}{Private Artificial Intelligence (PAI) for Healthcare. \textit{Oral.} Shanghai Innovation Institute, China.}
+\dated{2024/11/27}{Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Poster.} 1st International Health Conference on Quality and Organization Excellence, Jeddah, Saudi Arabia.}
+\dated{2024/11/04}{Private Artificial Intelligence (PAI) for Healthcare. \textit{Oral.} Westlake University, China.}
+\dated{2024/10/28}{Private Artificial Intelligence (PAI) for Healthcare. \textit{Oral.} CUHK-Shenzhen, China.}
+\dated{2024/10/22}{Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Poster.} Health Innovation Week, 2024 Global Health Exhibition, Riyadh, Saudi Arabia.}
+\dated{2024/08/15}{AI for Healthcare: Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4. \textit{Oral.} Intelligent Computing Enabled Medicine, Shantou University Medical School, China.}
+\dated{2023/11/22}{Introduction to ChatGPT and Application of GPT in Healthcare. \textit{Oral.} Saudi Olympiad Elite Camp, King Abdullah University of Science and Technology, Saudi Arabia.}
+\dated{2023/09/20}{A Unified Method to Revoke the Private Data of Patients in Intelligent Healthcare with Audit to Forget. \textit{Oral.} CBRC Seminar, King Abdullah University of Science and Technology, Saudi Arabia.}
+\dated{2023/06/12}{SkinGPT-4: An Interactive Dermatology Diagnostic System with Visual Large Language Model. \textit{Oral.} \href{https://gptworkshop2023.kaust.edu.sa/}{Unlocking the Power of `ChatGPT'}, King Abdullah University of Science and Technology, Saudi Arabia.}
+\dated{2023/03/02}{Audit to Forget: A Unified Method to Revoke Patients' Private Data in Intelligent Healthcare. \textit{Poster.} CBRC session, \href{https://researchopenweek.kaust.edu.sa/}{KAUST Research Open Week}, Saudi Arabia.}
+\dated{2023/02/02}{Audit to Forget: A Unified Method to Revoke Patients' Private Data in Intelligent Healthcare. \textit{Oral \& Poster.} Spotlight, \href{https://cemse.kaust.edu.sa/ai/aii-symp-2023}{Rising Stars in AI Symposium 2023 at KAUST}, Saudi Arabia.}
+\dated{2022/11/10}{Privacy in Bioinformatics and Intelligent Healthcare. \textit{Poster.} Smart-Health Student Research Symposium, KAUST, Saudi Arabia.}
+\dated{2022/03/29}{PPML-Omics: a Privacy-Preserving federated Machine Learning system protects patients' privacy from omic data. \textit{Oral.} CBRC Dual Seminar, King Abdullah University of Science and Technology, Saudi Arabia.}
+\dated{2022/03/09}{PPML-Omics: a Privacy-Preserving federated Machine Learning system protects patients' privacy from omic data. \textit{Oral.} BDAI, Beijing, China.}
+
+%---------- PUBLICATIONS ----------
+
+\section{Publications (newest first)}
+{\small $^\#$equal contribution, $^*$corresponding author, \underline{supervised students}}
+
+\subsection*{Journal and Conference Papers}
+
+\textbf{2026}
+\begin{pubs}
+    \item[{[J43]}] \textbf{Frontiers in Imaging} \underline{Zhangtianyi Chen}, \underline{Hongyi Chen}, \underline{\textbf{Juexiao Zhou*}}. \textit{AI Algorithms and Systems Resilient to Cyber-Attacks for Privacy-Preserving Imaging: A Mini Review.} Accepted.
+    \item[{[C4]}] \textbf{EMNLP 2026} \underline{Xinyuan Zhang, Zijian Wang, Chang Dao}, \underline{\textbf{Juexiao Zhou*}}. \textit{Honesty-Aware Multi-Agent Framework for High-Fidelity Synthetic Data Generation in Digital Psychiatric Intake Doctor-Patient Interactions.} DOI: 10.18653/2026.findings-emnlp.2334
+    \item[{[C3]}] \textbf{ACMMM 2026 Workshop MCHM} \underline{Yuhao Shen}, Liyuan Sun, Yan Xu, Wenbin Liu, Shuping Zhang, Shawn Afvari, Zhongyi Han, Jiaoyan Song, Yongzhi Ji, Tao Lu, Xiaonan He, Xin Gao, \underline{\textbf{Juexiao Zhou*}}. \textit{SkinCaRe: A Multimodal Dermatology Dataset Annotated with Medical Caption and Chain-of-Thought Reasoning.} DOI: 10.1145/3840471.3842595
+    \item[{[C2]}] \textbf{ECCV 2026} \underline{Yuhao Shen, Jiahe Qian, Zhangtianyi Chen}, \underline{\textbf{Juexiao Zhou*}}. \textit{Towards Trustworthy Dermatology MLLMs: A Benchmark and Multimodal Evaluator for Diagnostic Narratives.} DOI: 10.1007/978-3-032-37083-9\_32
+    \item[{[J42]}] \textbf{Medical Image Analysis} Zhongyi Han$^\#$, Bin Wang$^\#$, Shenjing Wu$^\#$, \underline{\textbf{Juexiao Zhou$^\#$}}, Gongning Luo, Benzheng Wei, Xin Gao. \textit{Adaptive feature unlearning for trustworthy medical imaging privacy.} DOI: 10.1016/j.media.2026.104151
+    \item[{[J41]}] \textbf{Nature Methods} \underline{\textbf{Juexiao Zhou$^\#$}}, Xiaonan He, Kai Kang, Xin Gao. \textit{Pushing the boundaries of autonomous biological discovery.} DOI: 10.1038/s41592-026-03018-9
+\end{pubs}
+
+\textbf{2025}
+\begin{pubs}
+    \item[{[J40]}] \textbf{npj Artificial Intelligence} \underline{\textbf{Juexiao Zhou$^\#$}}, Haoyang Li, Siyuan Chen, \underline{Zhangtianyi Chen}, Zhongyi Han, Xin Gao. \textit{Large Language Models in Biomedicine and Healthcare.} DOI: 10.1038/s44387-025-00047-1
+    \item[{[J39]}] \textbf{Briefings in Bioinformatics} \underline{\textbf{Juexiao Zhou$^\#$}}, \underline{Jindong Jiang}, Zhongyi Han, \underline{Zijian Wang}, Xin Gao. \textit{Streamline Automated Biomedical Discoveries with Agentic Bioinformatics.} DOI: 10.1093/bib/bbaf505
+    \item[{[J38]}] \textbf{Nature Computational Science (IF: 12)} Xiuying Chen, Tairan Wang, \underline{\textbf{Juexiao Zhou}}, Xin Gao, Xiangliang Zhang. \textit{Evaluating and Mitigating Bias in AI-Driven Medical Text Generation.} DOI: 10.1038/s43588-025-00789-7
+    \item[{[J37]}] \textbf{Nature Communications (IF: 17)} Yuetan Chu$^\#$, Gongning Luo$^\#$, Longxi Zhou, Shaodong Cao, Guolin Ma, Xianglin Meng, Changchun Yang, Dan Mu, \underline{\textbf{Juexiao Zhou}}, Dexuan Xie, Ricardo Henao, Xigang Xiao, Lianming Wu, Zhaowen Qiu, Gianluca Setti, Xin Gao. \textit{Deep learning-driven pulmonary artery and vein segmentation reveals demography-associated vasculature anatomical differences.} DOI: s41467-025-56505-6
+\end{pubs}
+
+\textbf{2024}
+\begin{pubs}
+    \item[{[J36]}] \textbf{Protein Science (IF: 8.0)} Wenjia He, Xiaopeng Xu, Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Xin Gao. \textit{AggNet: Advancing Protein Aggregation Analysis Through Deep Learning and Protein Language Model.} DOI: 10.1002/pro.70031
+    \item[{[J35]}] \textbf{Communications Chemistry (IF: 5.9)} Xiuying Chen, Tairan Wang, Taicheng Guo, Kehan Guo, \underline{\textbf{Juexiao Zhou}}, Haoyang Li, Zirui Song, Xin Gao, Xiangliang Zhang. \textit{Unveiling the Power of Language Models in Chemical Research Question Answering.} DOI: 10.1038/s42004-024-01394-x
+    \item[{[J34]}] \textbf{Advanced Science (IF: 15.1)} \underline{\textbf{Juexiao Zhou$^\#$}}, Bin Zhang$^\#$, Guowei Li, Xiuying Chen, Haoyang Li, Xiaopeng Xu, Siyuan Chen, Liwei Liu, Xin Gao*. \textit{An AI Agent for Fully Automated Multi-omic Analyses.} DOI: 10.1002/\allowbreak advs.202407094
+    \item[{[J33]}] \textbf{Nature Communications (IF: 17)} \underline{\textbf{Juexiao Zhou$^\#$}}, Xiaonan He$^\#$, Liyuan Sun$^\#$, Jiannan Xu, Xiuying Chen, Yuetan Chu, Longxi Zhou, Xingyu Liao, Bin Zhang, Shawn Afvari, Xin Gao*. \textit{Pre-trained Multimodal Large Language Model Enhances Dermatological Diagnosis using SkinGPT-4.} DOI: 10.1038/s41467-024-50043-3
+    \item[{[J32]}] \textbf{Bioinformatics (IF: 5.8)} Xiaopeng Xu, Chencheng Xu, Wenjia He, Lesong Wei, Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Ruochi Zhang, Yu Wang, Yuanpeng Xiong, Xin Gao*. \textit{HELM-GPT: de novo macrocyclic peptide design using generative pre-trained transformer.} DOI: 10.1093/bioinformatics/btae364
+    \item[{[J31]}] \textbf{Computers in Biology and Medicine (IF: 7.7)} Siyuan Chen, Kaichuang Zhang, Jingdong Hu, Na Li, Ao Xu, Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Chao Huang, Yongguo Yu, and Xin Gao*. \textit{KaryoXpert: An Accurate Chromosome Segmentation and Classification Framework for Karyotyping Analysis without Training with Metaphase-Image Mask Annotations.} DOI: 10.1016/j.compbiomed.2024.108601
+    \item[{[J30]}] \textbf{Trends in Genetics (IF: 11.4)} \underline{\textbf{Juexiao Zhou}}, Chao Huang, Xin Gao*. \textit{Patient privacy in AI-driven omics methods.} DOI: 10.1016/j.tig.2024.03.004
+\end{pubs}
+
+\textbf{2023}
+\begin{pubs}
+    \item[{[J29]}] \textbf{Science Advances (IF: 15.4)} \underline{\textbf{Juexiao Zhou$^\#$}}, Siyuan Chen$^\#$, Yulian Wu$^\#$, Haoyang Li, Bin Zhang, Longxi Zhou, Yan Hu, Zihang Xiang, Zhongxiao Li, Ningning Chen, Wenkai Han, Di Wang and Xin Gao*. \textit{PPML-Omics: A privacy-preserving federated machine learning method protects patients' privacy in omic data.} DOI: 10.1126/sciadv.adh8601
+    \item[{[J28]}] \textbf{Computers in Biology and Medicine (IF: 7.7)} \underline{\textbf{Juexiao Zhou$^\#$}}, Longxi Zhou$^\#$, Di Wang, Xiaopeng Xu, Haoyang Li, Yuetan Chu, Wenkai Han, Xin Gao*. \textit{Personalized and privacy-preserving federated heterogeneous medical image analysis with PPPML-HMI.} DOI: 10.1016/j.compbiomed.2023.107861
+    \item[{[J27]}] \textbf{Communications Biology (IF: 6.548)} Xingyu Liao, Wufei Zhu, \underline{\textbf{Juexiao Zhou}}, Haoyang Li, Xiaopeng Xu, Bin Zhang, Xin Gao*. \textit{Repetitive DNA sequence detection and its role in the human genome.} DOI: 10.1038/s42003-023-05322-y
+    \item[{[J26]}] \textbf{Nature Communications (IF: 17)} \underline{\textbf{Juexiao Zhou$^\#$}}, Haoyang Li$^\#$, Xingyu Liao, Bin Zhang, Wenjia He, Zhongxiao Li, Longxi Zhou, Xin Gao*. \textit{A unified method to revoke the private data of patients in intelligent healthcare with audit to forget.} DOI: 10.1038/s41467-023-41703-x
+    \item[{[J25]}] \textbf{F1000 Research} Xiaopeng Xu, \underline{\textbf{Juexiao Zhou}}, Chen Zhu, Qing Zhan, Zhongxiao Li, Ruochi Zhang, Xingyu Liao, Xin Gao*. \textit{Optimization of binding affinities in chemical space with generative pre-trained transformer and deep reinforcement learning.} DOI: 10.12688/f1000research.130936.1
+    \item[{[J24]}] \textbf{Nature Communications (IF: 17)} Wenkai Han$^\#$, NingNing Chen$^\#$, Xinzhou Xu, Adil Salhi, \underline{\textbf{Juexiao Zhou}}, Zhongxiao Li, Huawen Zhong, Elva Gao, Ruochi Zhang, Yu Wang, Shiwei Sun, Peter Cheung, Xin Gao*. \textit{Predicting the antigenic evolution of SARS-COV-2 with deep learning.} DOI: 10.1038/s41467-023-39199-6
+    \item[{[J23]}] \textbf{Genomics, Proteomics \& Bioinformatics (IF: 10.1)} Xiaopeng Xu, Tiantian Xu, \underline{\textbf{Juexiao Zhou}}, Xingyu Liao, Ruochi Zhang, Yu Wang, Lu Zhang, Xin Gao*. \textit{AB-Gen: Antibody Library Design with Generative Pre-trained Transformer and Deep Reinforcement Learning.} DOI: 10.1016/j.gpb.2023.03.004
+    \item[{[J22]}] \textbf{Nature Communications (IF: 17)} Haoyang Li$^\#$, \underline{\textbf{Juexiao Zhou$^\#$}}, Zhongxiao Li, Siyuan Chen, Xingyu Liao, Bin Zhang, Ruochi Zhang, Yu Wang, Shiwei Sun, Xin Gao*. \textit{A comprehensive benchmarking with practical guidelines for cellular deconvolution of spatial transcriptomic.} DOI: 10.1038/s41467-023-37168-7
+    \item[{[J21]}] \textbf{Genome Research (IF: 9.438)} Yongkang Long$^\#$, Bin Zhang$^\#$, Shuye Tian, Jiajia Chan, \underline{\textbf{Juexiao Zhou}}, Zhongxiao Li, Yisheng Li, Zheng An, Xingyu Liao, Yu Wang, Shiwei Sun, Ying Xu, Yvonne Tay, Wei Chen*, Xin Gao*. \textit{Accurate transcriptome-wide identification and quantification of alternative polyadenylation from RNA-seq data with APAIQ.} DOI: 10.1101/gr.277177.122
+    \item[{[J20]}] \textbf{Cell Reports Methods} Zhongxiao Li$^\#$, Elva Gao$^\#$, \underline{\textbf{Juexiao Zhou}}, Wenkai Han, Xiaopeng Xu, and Xin Gao*. \textit{Applications of Deep Learning in Understanding Gene Regulation.} DOI: 10.1016/j.crmeth.2022.100384
+\end{pubs}
+
+\textbf{2022}
+\begin{pubs}
+    \item[{[J19]}] \textbf{Genomics, Proteomics \& Bioinformatics (IF: 10.1)} \underline{\textbf{Juexiao Zhou$^\#$}}, Bin Zhang$^\#$, Haoyang Li, Longxi Zhou, Zhongxiao Li, Yongkang Long, Wenkai Han, Mengran Wang, Huanhuan Cui, Wei Chen, Xin Gao*. \textit{Annotating TSSs in Multiple Cell Types Based on DNA Sequences and RNA-seq Data via DeeReCT-TSS.} DOI: 10.1016/j.gpb.2022.11.010
+    \item[{[J18]}] \textbf{Bioinformatics (IF: 6.931)} Haoyang Li, Hanmin Li, \underline{\textbf{Juexiao Zhou}} and Xin Gao*. \textit{SD2: Spatially resolved transcriptomics deconvolution through integration of spatial and dropout information.} DOI: 10.1093/bioinformatics/btac605
+    \item[{[J17]}] \textbf{Nature Machine Intelligence (IF: 25.9)} Longxi Zhou$^\#$, Xianglin Meng$^\#$, Yuxin Huang$^\#$, Kai Kang$^\#$, \underline{\textbf{Juexiao Zhou}}, Yuetan Chu, Haoyang Li, Dexuan Xie, Jiannan Zhang, Weizhen Yang, Na Bai, Yi Zhao, Mingyan Zhao, Guohua Wang, Lawrence Carin, Xigang Xiao, Kaijiang Yu, Zhaowen Qiu, Xin Gao*. \textit{An Interpretable Deep Learning Workflow for Discovering Sub-Visual Abnormalities in CT Scans of COVID-19 Inpatients and Survivors.} DOI: 10.1038/s42256-022-00483-7
+\end{pubs}
+
+\textbf{2021}
+\begin{pubs}
+    \item[{[J16]}] \textbf{Frontiers in Physiology (IF: 4.755)} Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Yi Zhou, Jieyu Chen, Feng Gao, Ying Xu, Xin Gao*. \textit{An interpretable computer-aided diagnosis method for periodontitis from panoramic radiographs.} DOI: 10.3389/fphys.2021.655556
+\end{pubs}
+
+\textbf{2020}
+\begin{pubs}
+    \item[{[J15]}] \textbf{Genomics, Proteomics \& Bioinformatics (IF: 10.1)} Zhongxiao Li, Yisheng Li, Bin Zhang, Yu Li, Yongkang Long, \underline{\textbf{Juexiao Zhou}}, Xudong Zou, Min Zhang, Yuhui Hu, Wei Chen, Xin Gao*. \textit{DeeReCT-APA: Prediction of Alternative Polyadenylation Site Usage through Deep Learning.} DOI: 10.1016/j.gpb.2020.05.004
+    \item[{[J14]}] \textbf{IEEE Transactions on Medical Imaging (IF: 11.037)} Longxi Zhou, Zhongxiao Li, \underline{\textbf{Juexiao Zhou}}, Haoyang Li, Yupeng Chen, Yuxin Huang, Dexuan Xie, Lintao Zhao, Ming Fan, Shahrukh Hashmi, Faisal AbdelKareem, Riham Eiada, Xigang Xiao, Lihua Li, Zhaowen Qiu, and Xin Gao*. \textit{A Rapid, Accurate and Machine-agnostic Segmentation and Quantification Method for CT-based COVID-19 Diagnosis.} DOI: 10.1109/TMI.2020.3001810
+    \item[{[J13]}] \textbf{Frontiers in Oncology (IF: 6.244)} Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Huiyan Sun, Zhaowen Qiu, Xin Gao* and Ying Xu*. \textit{CaMeRe: A novel tool for inference of cancer metabolic reprogramming.} DOI: 10.3389/\allowbreak fonc.2020.00207
+    \item[{[C1]}] \textbf{MICCAI 2020} Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Yi Zhou, Jieyu Chen, Feng Gao, Ying Xu, Xin Gao*. \textit{Automatic and interpretable model for periodontitis diagnosis in panoramic radiographs.} DOI: 10.1007/978-3-030-59713-9\_44
+\end{pubs}
+
+\textbf{Global Burden of Disease (GBD) Collaborations}
+\begin{pubs}
+    \item[{[J12]}] \textbf{Molecular Systems Biology (IF: 12.744)} Yisheng Li$^\#$, Bernhard Schaefke$^\#$, Xudong Zou, Min Zhang, Florian Heyd, Wei Sun, Bin Zhang, Guipeng Li, Weizheng Liang, Yuhao He, \underline{\textbf{Juexiao Zhou}}, Yunfei Li, Liang Fang, Yuhui Hu*. \textit{Pan-tissue analysis of allelic alternative polyadenylation suggests widespread functional regulation.} DOI: 10.15252/msb.20199367
+    \item[{[J11]}] \textbf{The Lancet (IF: 168.9)} GBD 2023 Causes of Death Collaborators* (authors listed alphabetically). \textit{Global burden of 292 causes of death in 204 countries and territories and 660 subnational locations, 1990--2023: a systematic analysis for the Global Burden of Disease Study 2023.} DOI: 10.1016/S0140-6736(25)01917-8
+    \item[{[J10]}] \textbf{The Lancet (IF: 168.9)} GBD 2023 Disease and Injury and Risk Factor Collaborators* (authors listed alphabetically). \textit{Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990--2023: a systematic analysis for the Global Burden of Disease Study 2023.} DOI: 10.1016/S0140-6736(25)01637-X
+    \item[{[J9]}] \textbf{The Lancet (IF: 168.9)} GBD 2023 Demographics Collaborators* (authors listed alphabetically). \textit{Global age-sex-specific all-cause mortality and life expectancy estimates for 204 countries and territories and 660 subnational locations, 1950--2023: a demographic analysis for the Global Burden of Disease Study 2023.} DOI: 10.1016/S0140-6736(25)01330-3
+    \item[{[J8]}] \textbf{The Lancet (IF: 168.9)} GBD 2023 Cancer Collaborators* (authors listed alphabetically). \textit{The global, regional, and national burden of cancer, 1990--2023, with forecasts to 2050: a systematic analysis for the Global Burden of Disease Study 2023.} DOI: 10.1016/S0140-6736(25)01635-6
+    \item[{[J7]}] \textbf{The Lancet Infectious Diseases (IF: 36.4)} GBD 2021 Upper Respiratory Infections Otitis Media Collaborators* (authors listed alphabetically). \textit{Global, regional, and national burden of upper respiratory infections and otitis media, 1990--2021: a systematic analysis from the Global Burden of Disease Study 2021.} DOI: 10.1016/S1473-3099(24)00430-4
+    \item[{[J6]}] \textbf{The Lancet (IF: 168.9)} GBD 2021 Forecasting Collaborators* (authors listed alphabetically). \textit{Burden of disease scenarios for 204 countries and territories, 2022--2050: a forecasting analysis for the Global Burden of Disease Study 2021.} DOI: 10.1016/S0140-6736(24)00685-8
+    \item[{[J5]}] \textbf{The Lancet (IF: 168.9)} GBD 2021 Risk Factors Collaborators* (authors listed alphabetically). \textit{Global burden and strength of evidence for 88 risk factors in 204 countries and 811 subnational locations, 1990--2021: a systematic analysis for the Global Burden of Disease Study 2021.} DOI: 10.1016/S0140-6736(24)00933-4
+    \item[{[J4]}] \textbf{The Lancet (IF: 168.9)} GBD 2021 Diseases and Injuries Collaborators* (authors listed alphabetically). \textit{Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990--2021: a systematic analysis for the Global Burden of Disease Study 2021.} DOI: 10.1016/S0140-6736(24)00757-8
+    \item[{[J3]}] \textbf{The Lancet (IF: 168.9)} GBD 2021 Causes of Death Collaborators* (authors listed alphabetically). \textit{Global burden of 288 causes of death and life expectancy decomposition in 204 countries and territories, 1990--2021: a systematic analysis for the Global Burden of Disease Study 2021.} DOI: 10.1016/S0140-6736(24)00367-2
+    \item[{[J2]}] \textbf{The Lancet (IF: 168.9)} GBD 2021 Fertility and Forecasting Collaborators* (authors listed alphabetically). \textit{Global fertility in 204 countries and territories, 1950--2021, with forecasts to 2100: a comprehensive demographic analysis for the Global Burden of Disease Study 2021.} DOI: 10.1016/S0140-6736(24)00550-6
+    \item[{[J1]}] \textbf{The Lancet (IF: 168.9)} GBD 2021 Demographics Collaborators* (authors listed alphabetically). \textit{Global age-sex-specific mortality, life expectancy, and population estimates in 204 countries and territories and 811 subnational locations, 1990--2021, and the impact of the COVID-19 pandemic: a comprehensive demographic analysis for the Global Burden of Disease Study 2021.} DOI: 10.1016/S0140-6736(24)00476-8
+\end{pubs}
+
+\subsection*{Pre-Prints}
+
+\begin{pubs}
+    \item[{[PP24]}] \underline{Zhangtianyi Chen}, \underline{Yuhao Shen}, \underline{Florensia Widjaja}, Yan Xu, Liyuan Sun, \underline{Zijian Wang}, \underline{Hongyi Chen}, \underline{Wufei Dai}, \underline{\textbf{Juexiao Zhou*}}. \textit{SkinGPT-X: A Self-Evolving Collaborative Multi-Agent System for Transparent and Trustworthy Dermatological Diagnosis.} under review.
+    \item[{[PP23]}] \underline{Yuhao Shen}, \underline{Zhangtianyi Chen}, \underline{Yuanhao He}, Yan Xu, Shuping Zhang, Liyuan Sun, \underline{Zijian Wang}, \underline{Yinghao Zhu}, \underline{Jiahe Qian}, \underline{Yuyuan Yang}, \underline{Ziwen Wang}, \underline{Xinyuan Zhang}, Wenbin Liu, Zongyuan Ge, Tao Lu, Siyuan Yan, \underline{\textbf{Juexiao Zhou*}}. \textit{A Multimodal Large Reasoning Model For Fair and Interpretable Dermatological Diagnosis Across Skin Tones.} under review.
+    \item[{[PP22]}] \underline{Ziwen Wang}, Jiajun Fan, Chaoran Cheng, Ruihan Guo, Yanru Qu, Zhipeng Xie, \underline{\textbf{Juexiao Zhou}}, Ge Liu. \textit{CryoGaussian: Physics-Informed Gaussian Splatting for Ultra-High Resolution Homogeneous and Heterogeneous Cryo-EM 3D Reconstruction.} under review.
+    \item[{[PP21]}] Siyuan Yan, Xieji Li, Dan Mo, Philipp Tschandl, Yiwen Jiang, Zhonghua Wang, Ming Hu, Lie Ju, Cristina Alonso, Yizhen Zheng, Jiahe Liu, \underline{\textbf{Juexiao Zhou}}, Camilla Chello, Jen Cheung, Julien Anriot, Luc Thomas, Clare Primiero, Gin Tan, Aik Ng, Simon See, Xiaoying Tang, Albert Ip, Xiaoyang Liao, Adrian Bowling, Martin Haskett, Shuang Zhao, Monika Janda, H Peter Soyer, Victoria Mar, Harald Kittler, Zongyuan Ge. \textit{A Vision-Language Foundation Model for Zero-shot Clinical Collaboration and Automated Concept Discovery in Dermatology.} under review.
+    \item[{[PP20]}] \underline{Xinyuan Zhang}, \underline{Zijian Wang}, \underline{Chang Dao}, \underline{\textbf{Juexiao Zhou*}}. \textit{Honesty-Aware Multi-Agent Framework for High-Fidelity Synthetic Data Generation in Digital Psychiatric Intake Doctor-Patient Interactions.} under review.
+    \item[{[PP19]}] \underline{\textbf{Juexiao Zhou}}, Xiaonan He, Kai Kang, Xin Gao. \textit{Pushing the boundaries of autonomous biological discovery.} under review.
+    \item[{[PP18]}] \underline{Jiahe Qian}, \underline{Yuhao Shen}, \underline{Zhangtianyi Chen}, \underline{\textbf{Juexiao Zhou*}}, Peisong Wang. \textit{CoTBox-TTT: Grounding Medical VQA with Visual Chain-of-Thought Boxes During Test-time Training.} under review.
+    \item[{[PP17]}] \underline{Yuhao Shen}, \underline{Jiahe Qian}, \underline{Zhangtianyi Chen}, \underline{Yuanhao He}, \underline{\textbf{Juexiao Zhou*}}. \textit{SkinGPT-R1: Adapter-Only Dual Distillation for Efficient Dermatology Reasoning.} under review.
+    \item[{[PP16]}] \underline{Yuhao Shen}, Liyuan Sun, Yan Xu, Wenbin Liu, Shuping Zhang, Shawn Afvari, Zhongyi Han, Jiaoyan Song, Yongzhi Ji, Tao Lu, Xiaonan He, Xin Gao, \underline{\textbf{Juexiao Zhou*}}. \textit{SkinCaRe: A Multimodal Dermatology Dataset Annotated with Medical Caption and Chain-of-Thought Reasoning.} under review.
+    \item[{[PP15]}] \underline{Florensia Widjaja}, \underline{Zhangtianyi Chen}, \underline{\textbf{Juexiao Zhou*}}. \textit{BioinfoMCP: A Unified Platform Enabling MCP Interfaces in Agentic Bioinformatics.} under review.
+    \item[{[PP14]}] \underline{Yuhao Shen}, \underline{Jiahe Qian}, Shuping Zhang, \underline{Zhangtianyi Chen}, Tao Lu, \underline{\textbf{Juexiao Zhou*}}. \textit{Towards Trustworthy Dermatology MLLMs: A Benchmark and Multimodal Evaluator for Diagnostic Narratives.} under review.
+    \item[{[PP13]}] \underline{Jiahe Qian}, Xiaotong Luo, \underline{\textbf{Juexiao Zhou*}}. \textit{MoE Meets Reparameterization: Reparameterizable Mixture-of-Experts Model Enhances Dermatology Diagnosis via Dense-to-Experts Distillation.} under review.
+    \item[{[PP12]}] \underline{\textbf{Juexiao Zhou}}, Zhongyi Han, Mankun Xin, Xingwei He, Guotao Wang, Jiaoyan Song, Gongning Luo, Wenjia He, Xintong Li, Yuetan Chu, Juanwen Chen, Bo Wang, Xia Wu, Wenwen Duan, Zhixia Guo, Liyan Bai, Yilin Pan, Xuefei Bi, Lu Liu, Long Feng, Xiaonan He, Xin Gao. \textit{Facial Foundational Model Advances Early Warning of Coronary Artery Disease from Live Videos with DigitalShadow.} under review.
+    \item[{[PP11]}] Longxi Zhou$^\#$, Yuetan Chu$^\#$, Xianglin Meng$^\#$, Gongning Luo$^\#$, \underline{\textbf{Juexiao Zhou}}, Kai Kang, Yang Gao, Xue Du, Anthony Capone, Dan Mu, Gang Yang, Manxi Xu, Shilong Sun, Hongwei Yu, Tong Zhang, Dexuan Xie, Mingsheng Lei, Guoxu Zhang, Shibo Wu, Lei Xu, Xin Guo, Jinyu Meng, Yuan Cheng, Ricardo Henao, Lawrence Carin, Yuan Qi, Gianluca Setti, Guo-Lin Ma, Zhaowen Qiu, Xin Gao. \textit{Beyond Perceptual Limit: Verifiable AI for Pulmonary Embolism Detection on Non-contrast CT.} under review.
+    \item[{[PP10]}] \textit{Mitigating Bias Catastrophic Inheritance in Medical Large Vision-Language Models with Logit Fairness Adjustment.} under review.
+    \item[{[PP9]}] \underline{\textbf{Juexiao Zhou}}, Jindong Jiang, Zhongyi Han, Xin Gao. \textit{Agentic Bioinformatics.} under review.
+    \item[{[PP8]}] Zhongyi Han$^\#$, Bin Wang$^\#$, Shenjing Wu$^\#$, \underline{\textbf{Juexiao Zhou$^\#$}}, Wenhao Wang, Gongning Luo, Benzheng Wei, Xin Gao. \textit{Adaptive Feature Unlearning for Trustworthy Healthcare Data Privacy.} under review.
+    \item[{[PP7]}] \underline{\textbf{Juexiao Zhou}}, Haoyang Li, Siyuan Chen, Zhongyi Han, Xin Gao. \textit{Large Language Models in Biomedicine and Healthcare.} under review.
+    \item[{[PP6]}] \underline{\textbf{Juexiao Zhou}}$^\#$, Liyuan Sun$^\#$, Yan Xu$^\#$, Wenbin Liu$^\#$, Shawn Afvari$^\#$, Zhongyi Han, Jiaoyan Song, Yongzhi Ji, Xiaonan He, Xin Gao*. \textit{SkinCAP: A Multi-modal Dermatology Dataset Annotated with Rich Medical Captions.} under review.
+    \item[{[PP5]}] Xuan Zhou$^\#$, Baolei Yuan$^\#$, Yeteng Tian, \underline{\textbf{Juexiao Zhou}}, Mengge Wang, Ismail Shakir, Yingzi Zhang, Chongwei Bi, Bayan Mohammed Aljamal, Mais Omar Hashem, Omar Imad Abuyousef, Firdous Mohammed Abdulwahab, Afshan Ali, Sarah Dunn, James Moresco, John Robert Yates III, Francesco Frassoni, Xin Gao, Fowzan Alkuraya, Juan Carlo Izpisua Belmonte, Mo Li*. \textit{Wiskott-Aldrich Syndrome Protein Regulates Nucleolar Organization and Function in Innate Immune Response.} under review.
+    \item[{[PP4]}] Xingyu Liao$^\#$, \underline{\textbf{Juexiao Zhou$^\#$}}, Bin Zhang$^\#$, Xingyi Li, Xiaopeng Xu, Haoyang Li, Xin Gao*. \textit{Deep Learning Enhanced Tandem Repeat Variation Identification via Multi-Modal Conversion of Nanopore Reads Alignment.} under review.
+    \item[{[PP3]}] \underline{\textbf{Juexiao Zhou$^\#$}}, Xiuying Chen$^\#$, Xin Gao*. \textit{Path to Medical AGI: Unify Domain-specific Medical LLMs with the Lowest Cost.} under review.
+    \item[{[PP2]}] Yuetan Chu$^\#$, Longxi Zhou$^\#$, \underline{\textbf{Juexiao Zhou}}, Yuxin Huang, Tianyi Xing, Dexuan Xie, Xigang Xiao, Zhaowen Qiu, Xin Gao*. \textit{An end-to-end workflow for robust pulmonary artery-vein segmentation on thick-slice chest CT.} under review.
+    \item[{[PP1]}] Longxi Zhou, Yitong Ding, Jiayang Guo, Ming Fan, \underline{\textbf{Juexiao Zhou}}, Haoyang Li, Yujiao Li, Yuxin Huang, Yi Zhao, Yuetan Chu, Kun Wang, Qiming Fang, Xin Gao, Hongxia Zhang, Lihua Li. \textit{Heart Region Anchoring: a Model-Agnostic Workflow to Improve Segmentation Robustness for Breast Cancer in DCE-MRI.} under review.
+\end{pubs}
+
+\subsection*{Posters \& Technical Reports}
+
+\begin{pubs}
+    \item[{[P6]}] \underline{\textbf{Juexiao Zhou}}, Xin Gao*. \textit{Privacy in Bioinformatics and Intelligent Healthcare.} Poster. \textbf{Smart-Health Student Research Symposium}, KAUST, Saudi Arabia, November 10, 2022.
+    \item[{[P5]}] Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Xin Gao*. \textit{Deetal-Perio: DEEp denTAL Advisor for Periodontitis Diagnosis based on Two-step Segmentation of Teeth and Gingiva with Lower-dimensional Features.} Poster. \textbf{DigitalHealth}, KAUST, 2020.
+    \item[{[P4]}] Haoyang Li, \underline{\textbf{Juexiao Zhou}}, Huiyan Sun, Zhaowen Qiu, Xin Gao* and Ying Xu*. \textit{CaMeRe: A novel tool for inference of cancer metabolic reprogramming.} Poster. \textbf{Advance In Artificial Intelligence}, KAUST, 2019.
+    \item[{[P3]}] Yongkang Long, \underline{\textbf{Juexiao Zhou}}, Zhongxiao Li, Wei Chen, Xin Gao*. \textit{DeeRect-PAS---A Deep-Learning based method for Transcriptome-wide PAS Identification.} Poster. \textbf{Advance In Artificial Intelligence}, KAUST, 2019.
+    \item[{[P2]}] Min Zhang, Yisheng Li, \underline{\textbf{Juexiao Zhou}}, Yuhao He, Guipeng Li, Liang Fang, Wei Chen*. \textit{Systematical discovery of cis-elements regulating alternative polyadenylation in mammalian cells.} Poster. \textbf{RNA Biology}, CSH Asia, 2019.
+    \item[{[P1]}] Min Zhang, Yisheng Li, \underline{\textbf{Juexiao Zhou}}, Yuhao He, Guipeng Li, Liang Fang, Wei Chen*. \textit{Systematical discovery of cis-elements regulating alternative polyadenylation in mammalian cells.} Poster. \textbf{Regulatory RNAs, Cell Symposia}, Berlin, Germany, May 12--14, 2019.
+\end{pubs}
+
+\subsection*{Patents and Patent Applications}
+
+\begin{pubs}
+    \item[{[PT5]}] \underline{\textbf{Juexiao Zhou}}, Xin Gao. \textit{Automated Bioinformatics Analysis via AutoBA.} KAUST reference: 2024-010.
+    \item[{[PT4]}] \underline{\textbf{Juexiao Zhou}}, Xin Gao. \textit{Personalized and privacy-preserving federated heterogeneous medical image analysis with PPPML-HMI.} KAUST reference: 2023-012.
+    \item[{[PT3]}] Xingyu Liao, \underline{\textbf{Juexiao Zhou}}, Xin Gao. \textit{A high-precision identification method of tandem repeat expansion based on refined alignment and deep learning.} KAUST reference: 2023-054.
+    \item[{[PT2]}] \underline{\textbf{Juexiao Zhou}}, Xin Gao. \textit{Audit to forget: a unified suite to revoke patients' private data in intelligent healthcare.} KAUST reference: 2023-056.
+    \item[{[PT1]}] \underline{\textbf{Juexiao Zhou}}, Xin Gao. \textit{A camera-based privacy-preserving early warning system for critical diseases.} KAUST reference: 2023-074.
+\end{pubs}
+
+%---------- MEMBERSHIPS ----------
+
+\section{Memberships}
+
+\dated{2018 -- present}{Member of Chinese Association for Artificial Intelligence (CAAI)}
+\dated{2022 -- present}{Member of the International Asia-Pacific Bioinformatics Network (APBioNET)}
+\dated{2023 -- present}{Member of Global Burden of Disease (GBD) Collaborator Network}
+\dated{2025 -- present}{Corresponding Member of the Bioinformatics Technical Committee, CCF}
+\dated{2025 -- present}{Member of ISCB-China Council}
+\dated{2025 -- present}{Member of the Oncology Imaging and Big Data Branch, Guangdong Medical Association}
+
+%---------- PRESS COVERAGE ----------
+
+\section{Press Coverage}
+
+\textbf{SkinGPT-4} was covered by:
+\begin{itemize}
+    \item How a Saudi university is using AI to transform the diagnosis and treatment of skin diseases, \textbf{Arab News}
+    \item How Saudi Arabia's SkinGPT-4 is Revolutionizing Skin Care?, \textbf{ChicHue}
+    \item {\zhfont 皮肤诊断“智能”升级：阿卜杜拉国王科技大学团队引入多模态大语言模型}, \textbf{\zhfont 澎湃新闻} (The Paper)
+    \item AI tool for diagnosing skin disorders, \textbf{KAUST Discovery}
+\end{itemize}
+
+\vspace{3pt}
+\textbf{PPML-Omics protects patients' privacy in omic data} was covered by:
+\begin{itemize}
+    \item Algorithm Proposed to Protect Patient Privacy, \textbf{Inside Precision Medicine}
+    \item An integrated shuffler optimizes the privacy of personal genomic data used for machine learning, \textbf{Today Headline}; \textbf{Tech Xplore}; \textbf{Microsoft Start}
+    \item Shuffling the deck for privacy, \textbf{ScienMag}; \textbf{Bioengineer.org}; \textbf{Newswise}; \textbf{EurekAlert}; \textbf{Eurasia Review}
+    \item A revolutionary approach that preserves the privacy of medical data (in Arabic), \textbf{nabd.ws}
+    \item Novel Privacy-Preserving Machine-Learning Method Developed for Genomics Data, \textbf{Biocompare}
+    \item Revolutionizing Healthcare: Secure Multi-Party Computation and Privacy-Preserving Machine Learning, \textbf{BNN Breaking}
+\end{itemize}
+
+\vspace{3pt}
+\textbf{Audit to forget} was covered by:
+\begin{itemize}
+    \item Un logiciel pour garantir le droit \`a l'oubli des patients dans l'IA en milieu de sant\'e, \textbf{Enerzine}
+    \item Safeguarding the right to be forgotten, \textbf{KAUST Discovery}
+\end{itemize}
+
+\end{document}
